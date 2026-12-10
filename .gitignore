@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Node / Tailwind
+node_modules/
+
+# Generated ML artifacts & local datasets
+models/*.joblib
+models/*.json
+data/*.csv
+static/css/output.css
+!data/.gitkeep
+!models/.gitkeep
+!static/css/.gitkeep
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+{
+  "name": "house-price-prediction-ui",
+  "version": "1.0.0",
+  "description": "Local Tailwind CSS setup for UK House Price Prediction & Market Analytics",
+  "scripts": {
+    "dev:css": "npx tailwindcss -i ./src/input.css -o ./static/css/output.css --watch",
+    "build:css": "npx tailwindcss -i ./src/input.css -o ./static/css/output.css --minify"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.4.14"
+  }
+}
